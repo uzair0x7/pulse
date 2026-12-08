@@ -3,9 +3,7 @@
  *
  * The core engine is under construction in Phase 1. What is exported here
  * is the currently-stable subset: the error hierarchy, the operation
- * lifecycle, and the operation context types. Engine modules (scheduler,
- * queue, factory) will be added incrementally, each gated by tests, and
- * exported only once their behavior is fully settled.
+ * lifecycle, the operation context types, and the priority enum.
  */
 
 export {
@@ -27,3 +25,5 @@ export {
 } from './lifecycle.js';
 
 export type { OperationContext, OperationFn } from './executor.js';
+
+export type { Priority } from './queue.js';
